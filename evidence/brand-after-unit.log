@@ -1,0 +1,12 @@
+$ pnpm theme:build && vitest run tests/theme.test.tsx tests/contrast.test.mjs
+$ node scripts/build-theme.mjs
+Generated two CSS themes and TypeScript values (113 variables per mode).
+
+ RUN  v5.1.2 .
+
+
+ Test Files  2 passed (2)
+      Tests  5 passed (5)
+   Start at  15:03:31
+   Duration  251ms (environment 73%, import 18%, tests 5%, transform 2%, worker 1%)
+

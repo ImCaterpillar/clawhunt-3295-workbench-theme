@@ -1,0 +1,19 @@
+$ playwright test
+[WebServer] (node:12885) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:12891) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:12898) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"light":{"token":"#eeeeee","computed":"rgb(238, 238, 238)"},"dark":{"token":"#181818","computed":"rgb(24, 24, 24)"},"persistedExplicitMode":true,"systemTransitions":["light","dark","light"],"preference":"system"}
+  ✓  1 tests/theme.spec.ts:14:1 › 设置页切换实际页面颜色，跟随系统并在刷新后恢复 (319ms)
+{"css":"#0052d9","background":"rgb(0, 82, 217)"}
+  ✓  2 tests/theme.spec.ts:45:1 › 构建后从实际 TDesign 主按钮读回品牌色 (119ms)
+  ✓  3 tests/theme.spec.ts:65:1 › 明暗主题的主按钮依次使用默认、悬停和按下颜色 (1.8s)
+  ✓  4 tests/theme.spec.ts:84:1 › 存储被禁时仍可切换主题并在路由间保留选择 (217ms)
+  ✓  5 tests/theme.spec.ts:99:1 › 同源双标签同步并在清除设置后恢复系统模式 (144ms)
+
+  5 passed (3.4s)
